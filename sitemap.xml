@@ -6,7 +6,7 @@
   <!-- Homepage -->
   <url>
     <loc>https://prahilpower.com/</loc>
-    <lastmod>2025-11-22</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -14,21 +14,96 @@
       <image:title>Prahil Power Enterprise Logo</image:title>
       <image:caption>Leading Electrical Engineering Solutions Provider</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://prahilpower.com/images/sitephotos/site-image-6.jpg</image:loc>
+      <image:title>GIS substation commissioning</image:title>
+      <image:caption>Prahil Power engineer at a gas-insulated switchgear (GIS) hall during substation commissioning</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://prahilpower.com/images/sitephotos/site-image-4.jpg</image:loc>
+      <image:title>EHV equipment erection</image:title>
+      <image:caption>Erection of EHV switchyard equipment using a boom lift at a substation site</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://prahilpower.com/images/sitephotos/site-image-5.jpg</image:loc>
+      <image:title>GIS bay inspection</image:title>
+      <image:caption>Engineer inspecting gas-insulated switchgear bays before testing</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://prahilpower.com/images/sitephotos/site-image-1.jpg</image:loc>
+      <image:title>Joint inspection with client</image:title>
+      <image:caption>Prahil Power engineers and client team inspecting an outdoor GIS bay</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://prahilpower.com/images/sitephotos/site-image-12.jpg</image:loc>
+      <image:title>On-site testing in the switchyard</image:title>
+      <image:caption>Engineers carrying out on-site electrical testing with test kits in an outdoor switchyard</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://prahilpower.com/images/sitephotos/site-image-13.jpg</image:loc>
+      <image:title>Tower structure erection</image:title>
+      <image:caption>Crane-assisted erection of a substation tower structure</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://prahilpower.com/images/sitephotos/site-image-15.jpg</image:loc>
+      <image:title>Switchyard walkdown</image:title>
+      <image:caption>Engineers on a switchyard walkdown beside EHV circuit breakers</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://prahilpower.com/images/sitephotos/site-image-8.jpg</image:loc>
+      <image:title>Earthing installation</image:title>
+      <image:caption>Technicians welding earthing conductors during substation earthing installation</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://prahilpower.com/images/sitephotos/site-image-3.jpg</image:loc>
+      <image:title>Pre-commissioning review</image:title>
+      <image:caption>Pre-commissioning review with the client team inside a GIS building</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://prahilpower.com/images/sitephotos/site-image-14.jpg</image:loc>
+      <image:title>Substation site visit</image:title>
+      <image:caption>Site visit and progress review at an EHV substation switchyard</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://prahilpower.com/images/sitephotos/site-image-11.jpg</image:loc>
+      <image:title>Gantry structure assembly</image:title>
+      <image:caption>Site crew assembling steel gantry structures for a new substation</image:caption>
+    </image:image>
   </url>
   
   <!-- Products Page -->
   <url>
     <loc>https://prahilpower.com/products.html</loc>
-    <lastmod>2025-11-22</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>
+
+  <!-- Services Page -->
+  <url>
+    <loc>https://prahilpower.com/services.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Testing & Commissioning Page -->
+  <url>
+    <loc>https://prahilpower.com/testing.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://prahilpower.com/images/samples/substation-switchyard.webp</image:loc>
+      <image:title>AIS substation testing and commissioning</image:title>
+    </image:image>
   </url>
 
   <!-- Future pages can be added here -->
   <!-- Example:
   <url>
     <loc>https://prahilpower.com/about.html</loc>
-    <lastmod>2025-11-22</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
